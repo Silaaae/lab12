@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab12</string>
+    <string name="title_main">Ma Position GPS</string>
+    <string name="waiting_location">En attente de position...</string>
+    <string name="btn_show_map">Voir sur la carte</string>
+    <string name="title_activity_maps">Carte des positions</string>
+</resources>
